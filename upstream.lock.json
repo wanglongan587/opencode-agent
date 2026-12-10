@@ -1,27 +1,27 @@
 {
   "repo": "anomalyco/opencode",
-  "tag": "v2.4.6",
-  "publishedAt": "2026-12-08T06:21:40Z",
+  "tag": "v2.5.1",
+  "publishedAt": "2026-12-09T20:39:51Z",
   "assets": {
     "aarch64-apple-darwin": {
       "name": "opencode-darwin-arm64.zip",
-      "size": 117772299,
-      "sha256": "95a6c89aa5e6a73ba96ce74ac991c2a9069e15dee55b06abc3ef0b8c8bcc952e"
+      "size": 118286994,
+      "sha256": "f24bb17c7176a9064827b5098d953583aed4df89b01432ae99abfe3e6068e5ca"
     },
     "x86_64-unknown-linux-gnu": {
       "name": "opencode-linux-x64.tar.gz",
-      "size": 133727913,
-      "sha256": "fea03236fe825c9fcdebe879dc227d88031580656769fb38742ccdd7cce90fa9"
+      "size": 134247627,
+      "sha256": "44fb9fb3de611c98ea42a1f5b5fc016952044f69afafd392b86f867b64291def"
     },
     "aarch64-unknown-linux-gnu": {
       "name": "opencode-linux-arm64.tar.gz",
-      "size": 131564611,
-      "sha256": "80cc40d5e38bdd55b70582cb640b94a2f66d336868d3683d1265304119df65b1"
+      "size": 132082464,
+      "sha256": "6afc1b953127381518082622e338aec53d4f11f4840d99c3123e3b8845f23372"
     },
     "x86_64-pc-windows-msvc": {
       "name": "opencode-windows-x64.zip",
-      "size": 135228987,
-      "sha256": "a7419f73dc9c4ec0f12ab13573d13d425346a9ea04dcb6abadda99d9eaf2bfad"
+      "size": 135743746,
+      "sha256": "0072544b2a8bc9c8abbd866c7989bf41e70e8ff003b077acec8edbe63e7fe430"
     }
   }
 }
